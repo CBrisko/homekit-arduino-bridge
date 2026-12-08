@@ -1,4 +1,4 @@
-# HomeKit Sensor Bridge
+# HomeKit Arduino Bridge
 
 A microcontroller rig with temperature, motion, and door sensors that I bridged
 into HomeKit. Lights, the garage, and the thermostat now all respond to what
